@@ -434,3 +434,11 @@ img,video,iframe{max-width:100%}
  .team>article:nth-of-type(4){grid-column:2}
  .team>article:nth-of-type(5){grid-column:3}
 }
+/* Équipe réorganisée : Charles | duo | Victoire, puis Victor | Arthur | Louis */
+@media (min-width:1001px){
+ .team{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .team>article{grid-column:auto!important;grid-row:auto!important;width:auto!important;justify-self:stretch!important}
+ .member.duo{display:flex;flex-direction:column;justify-content:flex-start}
+ .member.duo .duo-photo{aspect-ratio:4/5;flex:none}
+}
+@media (min-width:641px) and (max-width:1000px){.member.duo{order:-1}}
